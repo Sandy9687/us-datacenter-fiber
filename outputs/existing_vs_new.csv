@@ -1,0 +1,5 @@
+group,n,median_people_within_25km,share_under_100k_people,median_km_to_existing,share_over_50km_from_existing
+Existing,1472,1095667.5,0.124,0.192,0.043
+Active projects,994,361622.5,0.221,19.801,0.287
+"Existing, without Virginia",1153,1059677.0,0.157,0.24,0.051
+"Active, without Virginia",731,274498.0,0.249,28.055,0.334

@@ -1,0 +1,14 @@
+pandas
+numpy
+geopandas>=1.0
+pyogrio
+shapely>=2.0
+scipy
+requests
+openpyxl
+h3
+statsmodels
+scikit-learn
+matplotlib
+folium
+jupyter

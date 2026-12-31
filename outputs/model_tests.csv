@@ -1,0 +1,9 @@
+model,auc_new_states,avg_precision_new_states,auc_first_records_2026,share_of_2026_counties_in_top_10pct
+"All drivers, logistic",0.821,0.48,0.771,0.31
+All drivers plus a density curve,0.818,0.485,0.773,0.298
+"All drivers, boosted trees",0.793,0.428,0.753,0.292
+Without fiber,0.82,0.468,0.768,0.31
+Without power,0.795,0.458,0.743,0.316
+Without data centers nearby,0.811,0.455,0.764,0.316
+People nearby only,0.723,0.327,0.678,0.269
+Data centers nearby only,0.696,0.328,0.635,0.251
